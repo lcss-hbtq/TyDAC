@@ -139,20 +139,11 @@ python _run_gallery.py                                 # rebuild generated_galle
 
 ## Per-dataset tuned hyperparameters via Bayesian optimization (20 trials)
 
-| Dataset | d_h | L | drop | lr | wd | bs | ep | AUC |
-|---------|-----|---|------|------------|------------|-----|----|----|
-| HI-Small | 256 | 3 | 0.35 | 3.3×10⁻³ | 5.2×10⁻⁵ | 256 | 22 | 0.954 |
-| HI-Medium | 64 | 3 | 0.12 | 1.6×10⁻³ | 2.2×10⁻⁵ | 256 | 26 | 0.980 |
-| HI-Large | 128 | 2 | 0.23 | 2.3×10⁻⁴ | 3.8×10⁻⁴ | 128 | 17 | 0.996 |
-| LI-Small | 64 | 3 | 0.24 | 3.4×10⁻³ | 2.3×10⁻⁴ | 256 | 27 | 0.949 |
-| LI-Medium | 128 | 4 | 0.23 | 1.5×10⁻³ | 3.6×10⁻⁵ | 256 | 23 | 0.978 |
-| LI-Large | 32 | 3 | 0.39 | 6.3×10⁻³ | 3.0×10⁻⁵ | 64 | 15 | 0.994 |
-
-**Legend:**
-- d_h: hidden dimension
-- L: layers
-- drop: dropout
-- lr: learning rate
-- wd: weight decay
-- bs: batch size
-- ep: epochs
+| Dataset | Hidden Dimensions | Layers | Dropout | Learning Rate | Weight Decay | Batch Size | Epochs | AUC |
+|---------|-------------------|--------|---------|---------------|--------------|------------|--------|----|
+| HI-Small | 256               | 3      | 0.35    | 3.3×10⁻³      | 5.2×10⁻⁵     | 256        | 22     | 0.954 |
+| HI-Medium | 64                | 3      | 0.12    | 1.6×10⁻³      | 2.2×10⁻⁵     | 256        | 26     | 0.980 |
+| HI-Large | 128               | 2      | 0.23    | 2.3×10⁻⁴      | 3.8×10⁻⁴     | 128        | 17     | 0.996 |
+| LI-Small | 64                | 3      | 0.24    | 3.4×10⁻³      | 2.3×10⁻⁴     | 256        | 27     | 0.949 |
+| LI-Medium | 128               | 4      | 0.23    | 1.5×10⁻³      | 3.6×10⁻⁵     | 256        | 23     | 0.978 |
+| LI-Large | 32                | 3      | 0.39    | 6.3×10⁻³      | 3.0×10⁻⁵     | 64         | 15     | 0.994 |

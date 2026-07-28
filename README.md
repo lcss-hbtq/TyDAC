@@ -124,8 +124,7 @@ python _run_gallery.py                                 # rebuild generated_galle
 
 # Hyperparameters
 
-## Fixed hyperparameters shared across all IBM AML experiments {#hp-fixed}
-
+## Fixed hyperparameters shared across all IBM AML experiments
 | Component | Setting |
 |-----------|---------|
 | Encoder output dimension | 128 |
@@ -137,7 +136,7 @@ python _run_gallery.py                                 # rebuild generated_galle
 | Early stopping criterion | Validation F1 |
 | Random seeds | 3 |
 
-## Per-dataset tuned hyperparameters via Bayesian optimization (20 trials) {#hp-optimized}
+## Per-dataset tuned hyperparameters via Bayesian optimization (20 trials)
 
 | Dataset | Hidden Dimensions | Layers | Dropout | Learning Rate | Weight Decay | Batch Size | Epochs | AUC |
 |---------|-------------------|--------|---------|---------------|--------------|------------|--------|----|
